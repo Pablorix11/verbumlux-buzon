@@ -2,16 +2,6 @@
   "nota": "Vídeos listos para publicar. La tarea «Vídeo diario · Verbum Lux» publica cada entrada en Instagram (reel fuera de la cuadrícula), TikTok y YouTube a su hora si aún no está en Buffer. Al confirmarse las 3 enviadas, se quita de aquí.",
   "pendientes": [
     {
-      "fecha": "2026-11-30",
-      "hora": "19:00",
-      "archivo": "andres-2026-11-30.mp4",
-      "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/claude/video-diario-verbum-lux-zeunwz/andres-2026-11-30.mp4",
-      "portada_ms": 30000,
-      "titulo_tiktok": "El primer llamado · San Andrés, apóstol",
-      "titulo_youtube": "El primer llamado · San Andrés, apóstol (Mt 4, 18-20) | Verbum · Lux",
-      "texto": "El primer llamado.\n\nHoy, 30 de noviembre, la Iglesia celebra a san Andrés, apóstol, hermano de Simón Pedro y pescador del lago de Galilea. La tradición griega lo llama el «Primer Llamado». Según la tradición, murió en Patrás, en una cruz en forma de aspa.\n\n«Venid en pos de Mí y os haré pescadores de hombres.» Al instante, dejando las redes, le siguieron.\nMt 4, 19-20 (Evangelio de la fiesta)\n\nSan Andrés, ruega por nosotros.\n\nverbumetlux.com/santoral\n\n#SanAndrés #Apóstoles #Santoral #Católico #Vocación"
-    },
-    {
       "fecha": "2026-12-01",
       "hora": "19:00",
       "archivo": "retono-2026-12-01.mp4",
@@ -20,6 +10,16 @@
       "titulo_tiktok": "Un retoño del tronco de Isaí · Adviento",
       "titulo_youtube": "Un retoño del tronco de Isaí (Is 11, 1-10) · I semana de Adviento | Verbum · Lux",
       "texto": "De un tronco que parecía muerto sale un brote.\n\nEn la primera lectura de hoy, Isaías anuncia que del tronco cortado de Isaí, el padre del rey David, brotará un renuevo sobre el que descansará el Espíritu del Señor con sus dones, y que se alzará como bandera para todos los pueblos. La Iglesia lee en él al Mesías que esperamos en Adviento.\n\n«Saldrá un retoño del tronco de Isaí, y de sus raíces brotará un renuevo.»\nIs 11, 1 (primera lectura de hoy)\n\nLecturas del día en verbumetlux.com/lecturas\n\n#Adviento #Isaías #ÁrbolDeJesé #Católico #Esperanza"
+    },
+    {
+      "fecha": "2026-12-02",
+      "hora": "19:00",
+      "archivo": "panes-2026-12-02.mp4",
+      "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/claude/video-diario-verbum-lux-zeunwz/panes-2026-12-02.mp4",
+      "portada_ms": 27000,
+      "titulo_tiktok": "Siete panes · Evangelio del día (Mt 15)",
+      "titulo_youtube": "Siete panes y siete canastos (Mt 15, 34-38) · Evangelio del día | Verbum · Lux",
+      "texto": "Siete panes para cuatro mil hombres, y sobraron siete canastos.\n\nEn el Evangelio de hoy, la gente lleva tres días junto a Jesús en el monte y ya no tiene qué comer. Él toma los siete panes y unos pececillos, da gracias, los parte y los reparte por medio de sus discípulos. Todos comen hasta saciarse.\n\n«Y todos comieron y se saciaron, y levantaron lo sobrante de los pedazos, siete canastos llenos.»\nMt 15, 37 (Evangelio de hoy)\n\nLecturas del día en verbumetlux.com/lecturas\n\n#Adviento #EvangelioDeHoy #Eucaristía #Católico #Biblia"
     }
   ],
   "reserva": [
