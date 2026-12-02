@@ -2,16 +2,6 @@
   "nota": "Vídeos listos para publicar. La tarea «Vídeo diario · Verbum Lux» publica cada entrada en Instagram (reel fuera de la cuadrícula), TikTok y YouTube a su hora si aún no está en Buffer. Al confirmarse las 3 enviadas, se quita de aquí.",
   "pendientes": [
     {
-      "fecha": "2026-12-01",
-      "hora": "19:00",
-      "archivo": "retono-2026-12-01.mp4",
-      "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/claude/video-diario-verbum-lux-zeunwz/retono-2026-12-01.mp4",
-      "portada_ms": 27000,
-      "titulo_tiktok": "Un retoño del tronco de Isaí · Adviento",
-      "titulo_youtube": "Un retoño del tronco de Isaí (Is 11, 1-10) · I semana de Adviento | Verbum · Lux",
-      "texto": "De un tronco que parecía muerto sale un brote.\n\nEn la primera lectura de hoy, Isaías anuncia que del tronco cortado de Isaí, el padre del rey David, brotará un renuevo sobre el que descansará el Espíritu del Señor con sus dones, y que se alzará como bandera para todos los pueblos. La Iglesia lee en él al Mesías que esperamos en Adviento.\n\n«Saldrá un retoño del tronco de Isaí, y de sus raíces brotará un renuevo.»\nIs 11, 1 (primera lectura de hoy)\n\nLecturas del día en verbumetlux.com/lecturas\n\n#Adviento #Isaías #ÁrbolDeJesé #Católico #Esperanza"
-    },
-    {
       "fecha": "2026-12-02",
       "hora": "19:00",
       "archivo": "panes-2026-12-02.mp4",
@@ -20,6 +10,16 @@
       "titulo_tiktok": "Siete panes · Evangelio del día (Mt 15)",
       "titulo_youtube": "Siete panes y siete canastos (Mt 15, 34-38) · Evangelio del día | Verbum · Lux",
       "texto": "Siete panes para cuatro mil hombres, y sobraron siete canastos.\n\nEn el Evangelio de hoy, la gente lleva tres días junto a Jesús en el monte y ya no tiene qué comer. Él toma los siete panes y unos pececillos, da gracias, los parte y los reparte por medio de sus discípulos. Todos comen hasta saciarse.\n\n«Y todos comieron y se saciaron, y levantaron lo sobrante de los pedazos, siete canastos llenos.»\nMt 15, 37 (Evangelio de hoy)\n\nLecturas del día en verbumetlux.com/lecturas\n\n#Adviento #EvangelioDeHoy #Eucaristía #Católico #Biblia"
+    },
+    {
+      "fecha": "2026-12-03",
+      "hora": "19:00",
+      "archivo": "javier-2026-12-03.mp4",
+      "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/claude/video-diario-verbum-lux-zeunwz/javier-2026-12-03.mp4",
+      "portada_ms": 30000,
+      "titulo_tiktok": "San Francisco Javier · hasta las puertas de China",
+      "titulo_youtube": "San Francisco Javier, patrono de las misiones (Mc 16, 15) | Verbum · Lux",
+      "texto": "Salió de Lisboa en 1541 y no volvió nunca a Europa.\n\nHoy, 3 de diciembre, la Iglesia celebra a san Francisco Javier, navarro, compañero de san Ignacio y patrono universal de las misiones. Llevó el Evangelio a la India, Malaca y Japón, y murió en la isla de Sancián, frente a China, esperando poder entrar en ella, el 3 de diciembre de 1552.\n\n«Id por el mundo entero, predicad el Evangelio a toda la creación.»\nMc 16, 15 (Evangelio de la memoria)\n\nSan Francisco Javier, ruega por nosotros.\n\nverbumetlux.com/santoral\n\n#SanFranciscoJavier #Misiones #Santoral #Católico #Adviento"
     }
   ],
   "reserva": [
