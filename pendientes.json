@@ -2,24 +2,14 @@
   "nota": "Vídeos listos para publicar. La tarea «Vídeo diario · Verbum Lux» publica cada entrada en Instagram (reel fuera de la cuadrícula), TikTok y YouTube a su hora si aún no está en Buffer. Al confirmarse las 3 enviadas, se quita de aquí.",
   "pendientes": [
     {
-      "fecha": "2026-12-05",
-      "hora": "10:00",
-      "archivo": "mies2-2026-12-05.mp4",
-      "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/claude/video-diario-verbum-lux-zeunwz/mies2-2026-12-05.mp4",
-      "portada_ms": 31000,
-      "titulo_tiktok": "La mies es grande · Evangelio del día (Mt 9)",
-      "titulo_youtube": "La mies es grande, los obreros pocos (Mt 9, 37-38) · Evangelio del día | Verbum · Lux",
-      "texto": "Un campo entero maduro y apenas unos pocos para recogerlo.\n\nEn el Evangelio de hoy, Jesús recorre ciudades y aldeas, ve a las muchedumbres «como ovejas que no tienen pastor» y pide a los suyos que recen por los que han de trabajar en la cosecha. Después llama a sus doce discípulos y los envía.\n\n«La mies es grande, mas los obreros son pocos. Rogad pues al Dueño de la mies que envíe obreros a su mies».\nMt 9, 37-38 (Evangelio de hoy)\n\nLecturas del día en verbumetlux.com/lecturas\n\n#Adviento #EvangelioDeHoy #Vocación #Católico #Biblia"
-    },
-    {
       "fecha": "2026-12-06",
       "hora": "10:00",
-      "archivo": "camino-2026-12-06.mp4",
-      "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/claude/video-diario-verbum-lux-zeunwz/camino-2026-12-06.mp4",
-      "portada_ms": 30000,
-      "titulo_tiktok": "Preparad el camino del Señor · II Domingo de Adviento",
-      "titulo_youtube": "Preparad el camino del Señor (Mc 1, 3 · Is 40, 4) · II Domingo de Adviento | Verbum · Lux",
-      "texto": "Una voz en el desierto, y un camino que se abre hasta el horizonte.\n\nEn el Evangelio de este segundo domingo de Adviento, Juan el Bautista aparece en el desierto y Marcos lo presenta con las palabras de Isaías: preparar el camino del Señor, allanar los montes, alzar los valles, para que la gloria de Dios se manifieste y la vea toda carne.\n\n«Voz de uno que clama en el desierto: Preparad el camino del Señor, enderezad sus sendas».\nMc 1, 3 (Evangelio del domingo)\n\nLecturas del día en verbumetlux.com/lecturas\n\n#Adviento #EvangelioDelDomingo #JuanBautista #Católico #Esperanza"
+      "archivo": "agua-2026-12-06.mp4",
+      "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/claude/video-diario-verbum-lux-zeunwz/agua-2026-12-06.mp4",
+      "portada_ms": 20000,
+      "titulo_tiktok": "Con agua y con Espíritu Santo · II Domingo de Adviento",
+      "titulo_youtube": "Os bautizará con Espíritu Santo (Mc 1, 7-8) · II Domingo de Adviento | Verbum · Lux",
+      "texto": "El agua prepara; el Espíritu llena.\n\nEn el Evangelio de este segundo domingo de Adviento, Juan bautiza en el Jordán y anuncia a otro que viene detrás de él: él solo puede bautizar con agua; el que llega bautizará con Espíritu Santo.\n\n«Yo os he bautizado con agua, pero Él os bautizará con Espíritu Santo».\nMc 1, 8 (Evangelio del domingo)\n\nLecturas del día en verbumetlux.com/lecturas\n\n#Adviento #EvangelioDelDomingo #JuanBautista #EspírituSanto #Católico"
     }
   ],
   "reserva": [
