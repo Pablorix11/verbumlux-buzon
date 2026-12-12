@@ -2,16 +2,6 @@
   "nota": "Vídeos listos para publicar. La tarea «Vídeo diario · Verbum Lux» publica cada entrada en Instagram (reel fuera de la cuadrícula), TikTok y YouTube a su hora si aún no está en Buffer. Al confirmarse las 3 enviadas, se quita de aquí.",
   "pendientes": [
     {
-      "fecha": "2026-12-11",
-      "hora": "19:00",
-      "archivo": "os-tocamos-la-flauta-2026-12-11.mp4",
-      "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/claude/video-diario-verbum-lux-zeunwz/os-tocamos-la-flauta-2026-12-11.mp4",
-      "portada_ms": 20000,
-      "titulo_tiktok": "Os tocamos la flauta · Mt 11, 17",
-      "titulo_youtube": "Os tocamos la flauta (Mt 11, 16-19) · II semana de Adviento | Verbum · Lux",
-      "texto": "Por donde pasa, se enciende.\n\nEn el Evangelio de hoy, Jesús compara a su generación con unos muchachos sentados en la plaza, que no responden ni a la música alegre ni al canto de duelo. Juan vino con ayuno y lo llamaron endemoniado; vino el Hijo del Hombre, que come y bebe, y lo llamaron glotón y amigo de pecadores.\n\n«Os tocamos la flauta y no danzasteis, entonamos cantos fúnebres y no plañisteis.»\nMt 11, 17 (Evangelio de hoy)\n\nLecturas del día en verbumetlux.com/lecturas\n\n#Adviento #EvangelioDeHoy #Sabiduría #Católico #Biblia"
-    },
-    {
       "fecha": "2026-12-12",
       "hora": "10:00",
       "archivo": "bendita-tu-guadalupe-2026-12-12.mp4",
@@ -20,6 +10,16 @@
       "titulo_tiktok": "Bendita tú · Lc 1, 42",
       "titulo_youtube": "Bendita tú (Lc 1, 42) · Nuestra Señora de Guadalupe | Verbum · Lux",
       "texto": "Rosas abiertas en pleno invierno.\n\nHoy, 12 de diciembre, la Iglesia celebra a Nuestra Señora de Guadalupe, patrona de América. En el Evangelio de la fiesta, María sube de prisa a la montaña de Judá e Isabel, al recibirla, la saluda en alta voz.\n\n«¡Bendita tú entre las mujeres, y bendito el fruto de tu seno!»\nLc 1, 42 (Evangelio de hoy)\n\nSanta María de Guadalupe, ruega por nosotros.\n\nLecturas del día en verbumetlux.com/lecturas\n\n#VirgenDeGuadalupe #Guadalupe #Adviento #Católico #María"
+    },
+    {
+      "fecha": "2026-12-13",
+      "hora": "10:00",
+      "archivo": "testigo-de-la-luz-2026-12-13.mp4",
+      "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/claude/video-diario-verbum-lux-zeunwz/testigo-de-la-luz-2026-12-13.mp4",
+      "portada_ms": 32000,
+      "titulo_tiktok": "Testigo de la luz · Jn 1, 7",
+      "titulo_youtube": "Testigo de la luz (Jn 1, 6-8) · III Domingo de Adviento, Gaudete | Verbum · Lux",
+      "texto": "Uno vestido de rosa señala hacia el alba.\n\nIII Domingo de Adviento, «Gaudete», el domingo de la alegría. El Evangelio presenta a Juan el Bautista como testigo: no es él la luz, sino quien la anuncia; y a los enviados de Jerusalén les dice que en medio de ellos está uno a quien no conocen.\n\n«Él vino como testigo, para dar testimonio acerca de la luz, a fin de que todos creyesen por Él.»\nJn 1, 7 (Evangelio de hoy)\n\nLecturas del día en verbumetlux.com/lecturas\n\n#Gaudete #Adviento #EvangelioDeHoy #Católico #Biblia"
     }
   ],
   "reserva": [
