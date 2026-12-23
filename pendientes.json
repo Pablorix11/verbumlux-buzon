@@ -1,39 +1,59 @@
 {
-  "nota": "Vídeos listos para publicar. La tarea «Vídeo diario · Verbum Lux» publica cada entrada en Instagram (reel fuera de la cuadrícula), TikTok y YouTube a su hora si aún no está en Buffer. Al confirmarse las 3 enviadas, se quita de aquí.",
-  "pendientes": [
-    {
-      "fecha": "2026-12-19",
-      "hora": "10:00",
-      "archivo": "zacarias-2026-12-19.mp4",
-      "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/claude/video-diario-verbum-lux-zeunwz/zacarias-2026-12-19.mp4",
-      "portada_ms": 31000,
-      "titulo_tiktok": "Zacarías en el santuario · Lc 1, 13",
-      "titulo_youtube": "Zacarías en el santuario (Lc 1, 5-25) · 19 de diciembre | Verbum · Lux",
-      "texto": "Un sacerdote anciano entra solo a ofrecer el incienso y sale sin poder decir una palabra.\n\nEn el Evangelio de hoy, mientras el pueblo reza fuera del santuario, un ángel se aparece a Zacarías junto al altar y le anuncia que Isabel, su mujer, estéril y de edad avanzada, le dará un hijo. Zacarías duda y queda mudo hasta que se cumpla.\n\n«No temas, Zacarías, pues tu súplica ha sido escuchada: Isabel, tu mujer, te dará un hijo, al que pondrás por nombre Juan.»\nLc 1, 13 (Evangelio de hoy)\n\nLecturas del día en verbumetlux.com/lecturas\n\n#EvangelioDeHoy #Adviento #Católico #Biblia #JuanElBautista"
-    }
-  ],
-  "reserva": [
-    {
-      "fecha": null,
-      "hora": "19:00",
-      "archivo": "reserva/presentacion-virgen.mp4",
-      "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/claude/video-diario-verbum-lux-zeunwz/reserva/presentacion-virgen.mp4",
-      "portada_ms": 28000,
-      "titulo_tiktok": "Peldaño a peldaño · Presentación de la Virgen María",
-      "titulo_youtube": "Peldaño a peldaño · Presentación de la Virgen María | Verbum · Lux",
-      "texto": "Peldaño a peldaño.\n\nHoy, 21 de noviembre, la Iglesia recuerda la Presentación de la Virgen María: según una antigua tradición, recogida en el Protoevangelio de Santiago, sus padres, san Joaquín y santa Ana, la llevaron al Templo de Jerusalén siendo niña, de tres años, para consagrarla a Dios.\n\n«Quienquiera que hace la voluntad de mi Padre celestial, este es mi hermano, hermana o madre.»\nMt 12, 50 (Evangelio de hoy)\n\nSanta María, ruega por nosotros.\n\nverbumetlux.com/santoral\n\n#VirgenMaría #PresentaciónDeLaVirgen #Santoral #Católico #María",
-      "nota": "Guardado por petición del propietario (21-11-2026) para otro día. Ojo: el vídeo lleva «21 DE NOVIEMBRE» en pantalla y el texto dice «Hoy, 21 de noviembre»: usarlo el 21-11 de otro año o reajustar."
-    },
-    {
-      "fecha": null,
-      "hora": "10:00",
-      "archivo": "reserva/estudio-promo.mp4",
-      "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/claude/video-diario-verbum-lux-zeunwz/reserva/estudio-promo.mp4",
-      "portada_ms": 26000,
-      "titulo_tiktok": "Un cuadro y una palabra · verbumetlux.com/estudio",
-      "titulo_youtube": "Un cuadro y una palabra · el Estudio de Verbum Lux | Verbum · Lux",
-      "texto": "Un cuadro. Una palabra.\n\nEn el Estudio de Verbum Lux puedes elegir una obra del catálogo por época, autor, tema o santo, añadirle un versículo, una oración, un texto del catecismo o el santo del día, y darle forma con diecisiete plantillas para compartirla.\n\n«Pues de la grandeza y hermosura de las creaturas, se puede a las claras venir al conocimiento de su Creador.»\nSab 13, 5\n\nTe esperamos en verbumetlux.com/estudio\n\n#ArteSacro #Biblia #Católico #Evangelización #VerbumLux",
-      "nota": "Retirado del 28-11 a petición del propietario (no le gustó). No reutilizar sin rehacerlo."
-    }
-  ]
+ "nota": "Vídeos listos para publicar. La tarea «Vídeo diario · Verbum Lux» publica cada entrada en Instagram (reel fuera de la cuadrícula), TikTok y YouTube a su hora si aún no está en Buffer. Al confirmarse las 3 enviadas, se quita de aquí.",
+ "pendientes": [
+  {
+   "fecha": "2026-12-19",
+   "hora": "10:00",
+   "archivo": "zacarias-2026-12-19.mp4",
+   "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/claude/video-diario-verbum-lux-zeunwz/zacarias-2026-12-19.mp4",
+   "portada_ms": 31000,
+   "titulo_tiktok": "Zacarías en el santuario · Lc 1, 13",
+   "titulo_youtube": "Zacarías en el santuario (Lc 1, 5-25) · 19 de diciembre | Verbum · Lux",
+   "texto": "Un sacerdote anciano entra solo a ofrecer el incienso y sale sin poder decir una palabra.\n\nEn el Evangelio de hoy, mientras el pueblo reza fuera del santuario, un ángel se aparece a Zacarías junto al altar y le anuncia que Isabel, su mujer, estéril y de edad avanzada, le dará un hijo. Zacarías duda y queda mudo hasta que se cumpla.\n\n«No temas, Zacarías, pues tu súplica ha sido escuchada: Isabel, tu mujer, te dará un hijo, al que pondrás por nombre Juan.»\nLc 1, 13 (Evangelio de hoy)\n\nLecturas del día en verbumetlux.com/lecturas\n\n#EvangelioDeHoy #Adviento #Católico #Biblia #JuanElBautista"
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "19:00",
+   "archivo": "desde-lo-alto-2026-12-24.mp4",
+   "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/claude/video-diario-verbum-lux-zeunwz/desde-lo-alto-2026-12-24.mp4",
+   "portada_ms": 10400,
+   "titulo_tiktok": "Desde lo alto · Benedictus · Lc 1, 78-79",
+   "titulo_youtube": "Desde lo alto · Benedictus (Lc 1, 67-79) · 24 de diciembre | Verbum · Lux",
+   "texto": "El sol no espera a que salgamos del barranco: baja él.\n\nEn el Evangelio de hoy, Zacarías recupera la voz tras meses de silencio y lo primero que hace es bendecir a Dios. Su canto, el Benedictus, anuncia una luz que viene de arriba y busca a los que están en lo más hondo.\n\n«gracias a las entrañas misericordiosas de nuestro Dios, por las que nos visitará desde lo alto el Oriente, para iluminar a los que en tinieblas y en sombra de muerte yacen, y dirigir nuestros pies por el camino de la paz.»\nLc 1, 78-79 (Evangelio de hoy)\n\nLecturas del día en verbumetlux.com/lecturas\n\n#EvangelioDeHoy #Nochebuena #Católico #Biblia #Adviento"
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "10:00",
+   "archivo": "el-manto-2026-12-25.mp4",
+   "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/claude/video-diario-verbum-lux-zeunwz/el-manto-2026-12-25.mp4",
+   "portada_ms": 30600,
+   "titulo_tiktok": "El cielo toca la tierra · Feliz Navidad",
+   "titulo_youtube": "El cielo toca la tierra · Feliz Navidad (Lc 2, 6-16) | Verbum · Lux",
+   "texto": "Esta noche el cielo ha tocado la tierra.\n\nMaría y José en la noche, unos pastores al raso, una multitud de ángeles. Y en medio, un niño acostado en un pesebre.\n\n«Hoy os ha nacido en la ciudad de David un Salvador, que es Cristo Señor.»\nLc 2, 11\n\nFeliz Navidad a todos, y gracias por estar aquí.\n\nLecturas del día en verbumetlux.com/lecturas\n\n#FelizNavidad #Navidad #EvangelioDeHoy #Católico #Biblia"
+  }
+ ],
+ "reserva": [
+  {
+   "fecha": null,
+   "hora": "19:00",
+   "archivo": "reserva/presentacion-virgen.mp4",
+   "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/claude/video-diario-verbum-lux-zeunwz/reserva/presentacion-virgen.mp4",
+   "portada_ms": 28000,
+   "titulo_tiktok": "Peldaño a peldaño · Presentación de la Virgen María",
+   "titulo_youtube": "Peldaño a peldaño · Presentación de la Virgen María | Verbum · Lux",
+   "texto": "Peldaño a peldaño.\n\nHoy, 21 de noviembre, la Iglesia recuerda la Presentación de la Virgen María: según una antigua tradición, recogida en el Protoevangelio de Santiago, sus padres, san Joaquín y santa Ana, la llevaron al Templo de Jerusalén siendo niña, de tres años, para consagrarla a Dios.\n\n«Quienquiera que hace la voluntad de mi Padre celestial, este es mi hermano, hermana o madre.»\nMt 12, 50 (Evangelio de hoy)\n\nSanta María, ruega por nosotros.\n\nverbumetlux.com/santoral\n\n#VirgenMaría #PresentaciónDeLaVirgen #Santoral #Católico #María",
+   "nota": "Guardado por petición del propietario (21-11-2026) para otro día. Ojo: el vídeo lleva «21 DE NOVIEMBRE» en pantalla y el texto dice «Hoy, 21 de noviembre»: usarlo el 21-11 de otro año o reajustar."
+  },
+  {
+   "fecha": null,
+   "hora": "10:00",
+   "archivo": "reserva/estudio-promo.mp4",
+   "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/claude/video-diario-verbum-lux-zeunwz/reserva/estudio-promo.mp4",
+   "portada_ms": 26000,
+   "titulo_tiktok": "Un cuadro y una palabra · verbumetlux.com/estudio",
+   "titulo_youtube": "Un cuadro y una palabra · el Estudio de Verbum Lux | Verbum · Lux",
+   "texto": "Un cuadro. Una palabra.\n\nEn el Estudio de Verbum Lux puedes elegir una obra del catálogo por época, autor, tema o santo, añadirle un versículo, una oración, un texto del catecismo o el santo del día, y darle forma con diecisiete plantillas para compartirla.\n\n«Pues de la grandeza y hermosura de las creaturas, se puede a las claras venir al conocimiento de su Creador.»\nSab 13, 5\n\nTe esperamos en verbumetlux.com/estudio\n\n#ArteSacro #Biblia #Católico #Evangelización #VerbumLux",
+   "nota": "Retirado del 28-11 a petición del propietario (no le gustó). No reutilizar sin rehacerlo."
+  }
+ ]
 }
