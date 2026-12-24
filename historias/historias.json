@@ -1,10 +1,5 @@
 {
- "nota": "Cola de historias de Instagram. La lee la tarea «Community manager · Verbum Lux». Las novedades las añade la sesión de producción cuando algo nuevo ya está publicado en la web.",
- "diarias": {
-  "patron": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/main/historias/AAAA-MM-DD.jpg",
-  "desde": "2026-12-25",
-  "hasta": "2027-03-02"
- },
+ "nota": "Cola de historias de Instagram. SOLO novedades de la web (Pablo, 24-12-2026: nada de historias por hacer historias). La lee la tarea «Community manager · Verbum Lux».",
  "novedades": [
   {
    "id": "simbolos",
