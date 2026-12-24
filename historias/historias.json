@@ -1,0 +1,31 @@
+{
+ "nota": "Cola de historias de Instagram. La lee la tarea «Community manager · Verbum Lux». Las novedades las añade la sesión de producción cuando algo nuevo ya está publicado en la web.",
+ "diarias": {
+  "patron": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/main/historias/AAAA-MM-DD.jpg",
+  "desde": "2026-12-25",
+  "hasta": "2027-03-02"
+ },
+ "novedades": [
+  {
+   "id": "simbolos",
+   "fecha": "2026-12-27",
+   "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/main/historias/novedad-simbolos.jpg",
+   "seccion": "Los símbolos del cuadro",
+   "ruta": "/simbolos"
+  },
+  {
+   "id": "lengua-madre",
+   "fecha": "2026-12-30",
+   "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/main/historias/novedad-lengua-madre.jpg",
+   "seccion": "Lengua madre",
+   "ruta": "/lengua-madre"
+  },
+  {
+   "id": "reyes",
+   "fecha": "2027-01-03",
+   "url": "https://raw.githubusercontent.com/Pablorix11/verbumlux-buzon/main/historias/novedad-reyes.jpg",
+   "seccion": "Tarjetas de Reyes",
+   "ruta": "/felicitar"
+  }
+ ]
+}
